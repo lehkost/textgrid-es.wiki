@@ -5,3 +5,4 @@
 * Initialize: iniciarse
 * Persistent: persistente
 * Machine-readable: legible por máquina
+* Log files: archivos de registro
