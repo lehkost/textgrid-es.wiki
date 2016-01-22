@@ -6,3 +6,4 @@
 * Persistent: persistente
 * Machine-readable: legible por máquina
 * Log files: archivos de registro
+* Error log view: registro de errores
