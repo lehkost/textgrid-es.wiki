@@ -5,3 +5,5 @@
 3. `base_._info.textgrid.lab.core.application_._OSGI-INF_._l10n_._bundle_es.properties`
 4. `base_._info.textgrid.lab.feedback.ui_._OSGI-INF_._l10n_._bundle_es.properties`
 5. `base_._info.textgrid.lab.feedback.ui_._src_._info_._textgrid_._lab_._feedback_._ui_._bugreport2_._messages_es.properties`
+
+6. `base_._info.textgrid.lab.feedback.ui_._src_._info_._textgrid_._lab_._feedback_._ui_._bugreport_._messages_es.properties`
