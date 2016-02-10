@@ -1,14 +1,23 @@
 * Copy Workflow: flujo de trabajo de copia
 
+***
+
 * Error log view: ventana de registro de errores
+
+***
 
 * Initialize: iniciarse
 
+***
+
 * Log files: archivos de registro
+
+***
 
 * Machine-readable: legible por máquina
 * Marketplace: Tienda
 
+***
 * Persistent: persistente
 * Proxy setting: configuración proxy
 
