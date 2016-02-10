@@ -1,3 +1,5 @@
+***
+
 * Copy Workflow: flujo de trabajo de copia
 
 ***
@@ -18,12 +20,17 @@
 * Marketplace: Tienda
 
 ***
+
 * Persistent: persistente
 * Proxy setting: configuración proxy
+
+***
 
 * TextGrid object: objeto TextGrid
 * TextGrid URI: URI de TextGrid
 * TextGrid User ID: ID de usuario TextGrid
+
+***
 
 * Wizard: Asistente de instalación
 * Workflow: flujo de trabajo
