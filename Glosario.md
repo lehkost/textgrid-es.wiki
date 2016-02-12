@@ -1,4 +1,5 @@
 * Auth: certificado
+* Authentification: identificación
 
 ***
 
@@ -15,6 +16,7 @@
 ***
 
 * Log files: archivos de registro
+* Log in: iniciar sesión/inicio de sesión
 
 ***
 
