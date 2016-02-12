@@ -38,6 +38,11 @@
 
 ***
 
+* URI: (el) URI
+* URL: (la) URL
+
+***
+
 * Wizard: Asistente de instalación
 * Workflow: flujo de trabajo
 * Workspace directory: carpeta del Espacio de Trabajo
