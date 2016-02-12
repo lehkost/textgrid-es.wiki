@@ -3,6 +3,7 @@
 
 ***
 
+* Canonicalize: Formalizar
 * Copy Workflow: flujo de trabajo de copia
 
 ***
@@ -25,6 +26,7 @@
 
 ***
 
+* Parse: analizar
 * Persistent: persistente
 * Proxy setting: configuración proxy
 
