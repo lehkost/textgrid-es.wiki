@@ -4,6 +4,7 @@
 ***
 
 * Canonicalize: Formalizar
+* Collapse: Contraer
 * Copy Workflow: flujo de trabajo de copia
 
 ***
