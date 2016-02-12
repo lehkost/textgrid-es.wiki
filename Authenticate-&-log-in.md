@@ -1,3 +1,5 @@
+EDIT: _authentification_ como _identificación_ y _log in_ como _iniciar sesión/inicio de sesión_.
+
 Buenas noches a todos:
 
 Esta tarde he estado traduciendo varios archivos con los que he tenido algún problema, en concreto:
