@@ -29,7 +29,7 @@
 ***
 
 * Parse: analizar
-* Persistent: persistente
+* Persistent: sólido
 * Proxy setting: configuración proxy
 
 ***
