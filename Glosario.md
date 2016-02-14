@@ -32,7 +32,7 @@
 * Machine-readable: legible por máquina
 * Managment: gestión
 * Marketplace: Tienda
-* Marketplace: Tieda virtual
+* Marketplace: Tienda virtual
 
 ***
 
