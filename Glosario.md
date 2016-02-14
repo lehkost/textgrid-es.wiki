@@ -38,6 +38,7 @@
 
 * Parse: analizar
 * Persistent: sólido
+* Plug-in: plug-in
 * Proxy setting: configuración proxy
 
 ***
