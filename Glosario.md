@@ -5,7 +5,9 @@
 
 * Canonicalize: Formalizar
 * Collapse: Contraer
+* Contribuitor: colaborador
 * Copy Workflow: flujo de trabajo de copia
+* Core: básico
 
 ***
 
@@ -28,7 +30,9 @@
 ***
 
 * Machine-readable: legible por máquina
+* Managment: gestión
 * Marketplace: Tienda
+* Marketplace: Tieda virtual
 
 ***
 
@@ -37,7 +41,10 @@
 * Proxy setting: configuración proxy
 
 ***
-
+* Refresh: actualizar
+* Report: informe
+* Rol: rol
+***
 * TextGrid object: objeto TextGrid
 * TextGridRep: TextGridRep
 * TextGrid URI: URI de TextGrid
