@@ -50,6 +50,7 @@
 * TextGridRep: TextGridRep
 * TextGrid URI: URI de TextGrid
 * TextGrid User ID: ID de usuario TextGrid
+* Text Image Link Editor: Editor de texto, imágenes y enlaces
 * TGPublish: TGPublish
 
 ***
