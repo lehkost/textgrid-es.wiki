@@ -20,3 +20,6 @@ This Wiki's purpose is to help coordinate the Spanish translation of the TextGri
 * Gimena del Río Riande
 * Antonio Jesús Sánchez Padial
 * Jesús Mena Casado
+
+### Acerca de
+![acerca de (captura de pantalla)](https://raw.githubusercontent.com/lehkost/textgrid-es/master/acerca_de_2016-02-29.png)
