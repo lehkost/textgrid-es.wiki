@@ -5,9 +5,9 @@ Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los va
 
 ***
 
-**CAMBIOS GENERALES**
+**CAMBIOS GENERALES PARA TODO TEXTGRID LAB**
 C: 
-* TextGridLab > TextGrid Lab [[La página de DARIAH](https://dariah.eu/contributions/selected-by-country/germany/textgrid.html) se refiere a la herramienta por separado]
+* TextGridLab > TextGrid Lab [[La página de DARIAH](https://dariah.eu/contributions/selected-by-country/germany/textgrid.html) se refiere a la herramienta por separado] - (En proceso)
 
 ***
 
