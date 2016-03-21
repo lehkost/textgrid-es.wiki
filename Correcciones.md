@@ -15,6 +15,7 @@ C:
 C: 
 * Bienvenida > Bienvenido [en la parte superior]
 * TextGrid Lab se actualiza continuamente, mejorando con nuevas características, y será publicado con regularidad. > TextGrid Lab mejora constantemente, incluyendo nuevas características, y será actualizado con regularidad.
+* Login > Iniciar sesión [en la parte superior derecha. En la parte inferior derecha aparece 'Iniciar sesión', así que hay que unificar.]
 
 ***
 
