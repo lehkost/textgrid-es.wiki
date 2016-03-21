@@ -1,7 +1,25 @@
-## Corrections Assembled During Beta Testing
+C:
+Os escribo las propuestas de cambios que vaya viendo por aquí: el objetivo principal es corregir fallos y, el segundo, aclarar lo máximo posible los contenidos. Explico los cambios entre corchetes [] y van precedidos de la inicial, para que podamos mantener una conversación sobre los cambios. Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los vayamos implementando (~ejemplo~).
 
-Please insert your corrections here (not sure how to structure this yet, just start a list 😇):
+**Welcome Screen**
+C: 
+* Bienvenida > Bienvenido [en la parte superior]
+* TextGrid Lab se actualiza continuamente, mejorando con nuevas características, y será publicado con regularidad. > TextGrid Lab mejora constantemente, incluyendo nuevas características, y será actualizado con regularidad.
 
-* first item
-* second item
-* etc.
+**Mercado**
+C: 
+* Hay que unificar: en el menú sale como «Mercado» y dentro de la herramienta como «Tienda TextGridLab» (Que tendría que ser 'Tienda TextGrid Lab'). Lo ideal sería buscar una tercera opción que no tenga connotaciones de pago (incluso manteniendo la original Marketplace).
+
+**Agregaciones**
+C:
+* No termina de convencerme lo de 'Agregaciones', pero no se me ocurre nada mejor.
+
+**Inicio de sesión**
+C:
+* Por favor, seleeciona tu institución de origen e identifícate. > Por favor, selecciona tu institución de origen e identifícate [sin punto y corrigiendo el 'seleeciona'].
+* Aquí serás dirigido directamente a la página de identifiación de DARIAH. > Serás redirigido a la página de identificación de DARIAH. [identifiación por identificación y simplificación de la frase]
+* Introduce el nombre de tu organización > Introduce el nombre de tu institución. [con punto]
+* Permíteme escoger desde una lista. > Escoger desde una lista [sin punto, en lista]
+* Permíteme indicar el lugar > Utilizar el buscador
+* Selecciona tu institución desde la lista de abajo > Elige tu institución desde la lista
+* Por favor, selecciona tu organización... > Selecciona tu institución
