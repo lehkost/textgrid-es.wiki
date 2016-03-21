@@ -1,5 +1,7 @@
 C:
-Os escribo las propuestas de cambios que vaya viendo por aquí: el objetivo principal es corregir fallos y, el segundo, aclarar lo máximo posible los contenidos. Explico los cambios entre corchetes [ ] y van precedidos de la inicial, para que podamos mantener una conversación sobre los cambios. Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los vayamos implementando (~~ejemplo~~).
+Os escribo las propuestas de cambios que vaya viendo por aquí: el objetivo principal es corregir fallos y, el segundo, aclarar lo máximo posible los contenidos. Explico los cambios entre corchetes [ ] y van precedidos de la inicial, para que podamos mantener una conversación sobre los cambios. 
+
+Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los vayamos implementando (~~ejemplo~~). He empezado con algunos cambios ortográficos que he localizado en el código: hay otros que no encuentro (los de inicio de sesión), creo que te los pasé directamente por correo, Frank.
 
 ***
 
@@ -24,8 +26,8 @@ C:
 
 **Inicio de sesión**
 C:
-* Por favor, seleeciona tu institución de origen e identifícate. > Por favor, selecciona tu institución de origen e identifícate [sin punto y corrigiendo el 'seleeciona'].
-* Aquí serás dirigido directamente a la página de identifiación de DARIAH. > Serás redirigido a la página de identificación de DARIAH. [identifiación por identificación y simplificación de la frase]
+* ~~Por favor, seleeciona tu institución de origen e identifícate. > Por favor, selecciona tu institución de origen e identifícate [sin punto y corrigiendo el 'seleeciona']~~.
+* Aquí serás dirigido directamente a la página de identifiación de DARIAH. > Serás dirigido a la página de identificación de DARIAH. [identifiación por identificación y simplificación de la frase]
 * Introduce el nombre de tu organización > Introduce el nombre de tu institución. [con punto]
 * Permíteme escoger desde una lista. > Escoger desde una lista [sin punto, en lista]
 * Permíteme indicar el lugar > Utilizar el buscador
