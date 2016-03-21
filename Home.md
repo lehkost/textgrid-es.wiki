@@ -8,7 +8,7 @@ This Wiki's purpose is to help coordinate the Spanish translation of the TextGri
 ### Beta Testing
 
 * You can beta test the Spanish TextGridLab as of now. Please download a Nightly version for your operating system here: [http://dev.digital-humanities.de/ci/job/lab-base/](http://dev.digital-humanities.de/ci/job/lab-base/)
-* Before proposing **[[corrections]]**, please check the [[Glosario]] for frequent vocabulary.
+* Before proposing [correcciones](https://github.com/lehkost/textgrid-es/wiki/Correcciones), please check the [[Glosario]] for frequent vocabulary.
 * If you use Linux and your OS doesn't run on a Spanish interface, start the Lab like this within the root directory of the installation: `./textgridlab -nl es`.
 
 ### Most active translators (according to [here](https://github.com/lehkost/textgrid-es/graphs/contributors)):
