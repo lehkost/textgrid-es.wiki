@@ -7,7 +7,7 @@ Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los va
 
 **CAMBIOS GENERALES**
 C: 
-* TextGridLab > TextGrid Lab
+* TextGridLab > TextGrid Lab [La página de DARIAH se refiere a la herramienta por separado]
 ***
 
 **Welcome Screen**
