@@ -8,6 +8,8 @@ C:
 * Bienvenida > Bienvenido [en la parte superior]
 * TextGrid Lab se actualiza continuamente, mejorando con nuevas características, y será publicado con regularidad. > TextGrid Lab mejora constantemente, incluyendo nuevas características, y será actualizado con regularidad.
 
+***
+
 **Mercado**
 C: 
 * Hay que unificar: en el menú sale como «Mercado» y dentro de la herramienta como «Tienda TextGridLab» (Que tendría que ser 'Tienda TextGrid Lab'). Lo ideal sería buscar una tercera opción que no tenga connotaciones de pago (incluso manteniendo la original Marketplace).
