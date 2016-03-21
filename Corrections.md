@@ -5,6 +5,11 @@ Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los va
 
 ***
 
+**CAMBIOS GENERALES**
+C: 
+* TextGridLab > TextGrid Lab
+***
+
 **Welcome Screen**
 C: 
 * Bienvenida > Bienvenido [en la parte superior]
@@ -14,7 +19,7 @@ C:
 
 **Mercado**
 C: 
-* Hay que unificar: en el menú sale como «Mercado» y dentro de la herramienta como «Tienda TextGridLab» (Que tendría que ser 'Tienda TextGrid Lab'). Lo ideal sería buscar una tercera opción que no tenga connotaciones de pago (incluso manteniendo la original Marketplace).
+* Hay que unificar: en el menú sale como «Mercado» y dentro de la herramienta como «Tienda TextGridLab» (Que tendría que ser 'Tienda TextGrid Lab'). Lo ideal sería buscar una tercera opción que no tenga connotaciones de pago (incluso manteniendo la original Marketplace). Quizá una traducción más libre (¿extensiones?)
 
 ***
 
