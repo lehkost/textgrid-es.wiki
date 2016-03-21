@@ -8,6 +8,7 @@ Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los va
 **CAMBIOS GENERALES PARA TODO TEXTGRID LAB**
 C: 
 * ~~TextGridLab > TextGrid Lab y TextGridRep > TextGrid Rep [[La página de DARIAH](https://dariah.eu/contributions/selected-by-country/germany/textgrid.html) se refiere a las herramientas por separado]~~
+
 ***
 
 **Welcome Screen**
