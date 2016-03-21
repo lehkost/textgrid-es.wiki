@@ -1,5 +1,7 @@
 C:
-Os escribo las propuestas de cambios que vaya viendo por aquí: el objetivo principal es corregir fallos y, el segundo, aclarar lo máximo posible los contenidos. Explico los cambios entre corchetes [] y van precedidos de la inicial, para que podamos mantener una conversación sobre los cambios. Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los vayamos implementando (~ejemplo~).
+Os escribo las propuestas de cambios que vaya viendo por aquí: el objetivo principal es corregir fallos y, el segundo, aclarar lo máximo posible los contenidos. Explico los cambios entre corchetes [ ] y van precedidos de la inicial, para que podamos mantener una conversación sobre los cambios. Si os parece bien podemos hacer una marca de tachado, por ejemplo, cuando los vayamos implementando (~ejemplo~).
+
+***
 
 **Welcome Screen**
 C: 
@@ -10,9 +12,13 @@ C:
 C: 
 * Hay que unificar: en el menú sale como «Mercado» y dentro de la herramienta como «Tienda TextGridLab» (Que tendría que ser 'Tienda TextGrid Lab'). Lo ideal sería buscar una tercera opción que no tenga connotaciones de pago (incluso manteniendo la original Marketplace).
 
+***
+
 **Agregaciones**
 C:
 * No termina de convencerme lo de 'Agregaciones', pero no se me ocurre nada mejor.
+
+***
 
 **Inicio de sesión**
 C:
